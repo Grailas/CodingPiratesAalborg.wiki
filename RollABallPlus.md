@@ -1,1 +1,2 @@
-TODO
+This project was about modifying the basic Unity tutorial game, Roll-a-ball, into something more interesting and give it more features, such as jump pads, basic enemies, camera controls and powerups. 
+The project ran for two seasons, fall 2018 and spring 2019. It was originally made in Unity Version 2018.3.9f1, but was upgraded to 2018.4.16f1 before being added to the repository.
