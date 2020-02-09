@@ -1,5 +1,6 @@
 # Overview
 ### [Guides](Guides)
+[Hjælpeguide](Hjælpeguide)
 
 ### [Assets](Assets)
 
