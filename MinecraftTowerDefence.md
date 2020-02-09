@@ -1,0 +1,3 @@
+This project was built from the ground up, its overall design decided by the participants. The game is of the  tower defense style, with various aesthetic and functional decisions being inspired by Minecraft.
+While not at a fully playable state, most essential features, such a turret tracking, shooting, enemy spawning and waypoint-based movement are functional. Missing features include in-game tower placement, economy, base health and a game end state.
+The original project was upgraded a few times, ending at Unity Version 2019.2.16f1. The uploaded version has been upgraded to 2019.2.20f1.
