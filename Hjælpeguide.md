@@ -1,4 +1,4 @@
-The [Hjælpeguide](https://github.com/Grailas/CodingPiratesAalborg/blob/master/Guides/Hj%C3%A6lpeguide.pdf) is intended to be a tool for Danish kids who are just starting on learning C# programming for making games in Unity. As the age range can be quite low, English proficiency may also be low, which can make not just learning the language difficult, but also searching for answers on the internet. Thus, the entire guide is written in Danish, while also containing the original English terms.
+The [Hjælpeguide](https://github.com/Grailas/CodingPiratesAalborg/blob/master/Guides/Hj%C3%A6lpeguide.pdf) is intended to be a tool for Danish kids who are just starting on learning C# programming for making games in Unity. As their age can be low, English proficiency may also be low, which can make not just learning the language difficult, but also searching for answers on the internet. Thus, the entire guide is written in Danish, while also containing the original English terms.
 
 The first chapter is mostly general to C# programming, while referring to usage in Unity. It focuses on concepts such as variables, classes, arithmetic, scope and good practices.
 
